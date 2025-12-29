@@ -1,0 +1,16 @@
+{
+  "name": "mangaka-dev",
+  "version": "1.0.0",
+  "description": "AI-powered image generation project using Google Gemini",
+  "main": "Project/main.py",
+  "scripts": {
+    "start": "python Project/main.py"
+  },
+  "dependencies": {
+    "google-genai": "latest",
+    "pillow": "latest"
+  },
+  "devDependencies": {},
+  "author": "",
+  "license": "ISC"
+}
